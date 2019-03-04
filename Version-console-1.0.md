@@ -1,4 +1,5 @@
 # Tạo trò chơi trên console.
+
 Quy tắc và luật chơi.
    +Ô đầu tiên được chọn sẽ luôn "an toàn" (không là bomb). Tránh chọn bomb dựa vào các số đã có.
 Logic trò chơi.
